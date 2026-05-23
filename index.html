@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hackathon App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace" aria-labelledby="app-title">
+        <div class="intro">
+          <p class="eyebrow">First vibecode build</p>
+          <h1 id="app-title">Hackathon Idea Tracker</h1>
+          <p>
+            Capture app ideas, mark the strongest ones, and keep momentum while
+            you shape the project.
+          </p>
+        </div>
+
+        <form class="idea-form" id="idea-form">
+          <label for="idea-input">Add an idea</label>
+          <div class="input-row">
+            <input
+              id="idea-input"
+              name="idea"
+              type="text"
+              autocomplete="off"
+              placeholder="Example: a study buddy app for busy parents"
+              required
+            />
+            <button type="submit">Add</button>
+          </div>
+        </form>
+
+        <section class="idea-board" aria-label="Saved ideas">
+          <div class="board-header">
+            <h2>Ideas</h2>
+            <span id="idea-count">0 saved</span>
+          </div>
+          <ul id="idea-list"></ul>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
